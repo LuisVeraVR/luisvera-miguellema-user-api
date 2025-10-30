@@ -1,0 +1,29 @@
+# Dependencias
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Archivos de entorno
+.env
+.env.local
+
+# Directorio de datos (opcional, dependiendo si quieres versionar los datos)
+# data/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build
+dist/
+build/
